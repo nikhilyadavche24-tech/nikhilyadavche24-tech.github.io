@@ -44,11 +44,13 @@ body{
 .profile{
     text-align:center;
 }
-.profile img{
+.profile img {
     height: 120px;
     width: 120px;
     border-radius: 50%;
     border: 1px solid #3a3a3a;
+    object-fit: cover;
+    object-position: center top;
 }
 .profile h2{
     font-size: 1.5rem;
